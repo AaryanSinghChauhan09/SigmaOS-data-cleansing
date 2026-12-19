@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-cleansing-maintenance
-description: Maintain SigmaOS-data-cleansing (system): data cleansing model.
+description: "Maintain SigmaOS-data-cleansing (system): data cleansing model."
 ---
 
 # SigmaOS-data-cleansing Maintenance & Parity Skill
