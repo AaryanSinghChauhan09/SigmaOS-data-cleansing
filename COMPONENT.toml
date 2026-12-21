@@ -7,7 +7,7 @@ description = "data cleansing model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-data-cleansing"]
 depends_on = []
 
 [maturity]
