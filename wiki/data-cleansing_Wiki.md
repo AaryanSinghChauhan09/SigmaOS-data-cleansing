@@ -4,7 +4,7 @@ data cleansing model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-cleansing`
 - **Maturity:** Implemented
 - **Language:** rust
 
